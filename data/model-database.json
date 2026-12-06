@@ -1,0 +1,480 @@
+{
+  "schema_version": 1,
+  "last_updated": "2026-12-07",
+  "models": [
+    {
+      "model": "Amazon Ergo",
+      "developer": "Amazon",
+      "first_release": "2026-12-01",
+      "latest_update": "2026-12-01",
+      "context_window": "1M",
+      "parameters": "1.1T total / 55B active",
+      "architecture": "MoE",
+      "license": "Amazon Ergo Open-Weights License",
+      "modalities": "text",
+      "release_type": "official release",
+      "source_urls": [
+        "https://www.aboutamazon.com/amazon-ergo",
+        "https://huggingface.co/Amazon-FMR/Ergo"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Qwen4-35B-A3B",
+      "developer": "Alibaba Qwen",
+      "first_release": "2026-12-04",
+      "latest_update": "2026-12-04",
+      "context_window": "~1M",
+      "parameters": "~35B / ~3B active",
+      "architecture": "Multimodal MoE",
+      "license": "Apache-2.0",
+      "modalities": "text,image,video->text",
+      "release_type": "official release",
+      "source_urls": [
+        "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "MiniMax M4",
+      "developer": "MiniMax",
+      "first_release": "2026-12-03",
+      "latest_update": "2026-12-03",
+      "context_window": "1M",
+      "parameters": "2.74T / 66B active",
+      "architecture": "Multimodal MoE",
+      "license": "Not published",
+      "modalities": "multimodal",
+      "release_type": "official release",
+      "source_urls": [
+        "https://www.minimax.io/blog/m4"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Gemini 4 Live",
+      "developer": "Google",
+      "first_release": "2026-12-02",
+      "latest_update": "2026-12-02",
+      "context_window": "Not disclosed",
+      "parameters": "Not disclosed",
+      "architecture": "Native audio",
+      "license": "Proprietary",
+      "modalities": "audio,video,text",
+      "release_type": "official release",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Gemini 4 Live Translate",
+      "developer": "Google",
+      "first_release": "2026-12-02",
+      "latest_update": "2026-12-02",
+      "context_window": "Not disclosed",
+      "parameters": "Not disclosed",
+      "architecture": "Speech-to-speech",
+      "license": "Proprietary",
+      "modalities": "audio",
+      "release_type": "official release",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "MedGemma 2 26B-A4B-it",
+      "developer": "Google",
+      "first_release": "2026-12-03",
+      "latest_update": "2026-12-03",
+      "context_window": "Not verified",
+      "parameters": "26B / ~4B active",
+      "architecture": "MoE VLM (Gemma 4)",
+      "license": "HAI-DEF (unconfirmed)",
+      "modalities": "text,image",
+      "release_type": "official release",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+        "https://huggingface.co/google/medgemma-2-26B-A4B-it"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "MedGemma 2 E4B-it",
+      "developer": "Google",
+      "first_release": "2026-12-03",
+      "latest_update": "2026-12-03",
+      "context_window": "Not verified",
+      "parameters": "~4B effective",
+      "architecture": "Gemma 4 E4B",
+      "license": "HAI-DEF (unconfirmed)",
+      "modalities": "text,image",
+      "release_type": "official release",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "CellGemma E4B",
+      "developer": "Google DeepMind",
+      "first_release": "2026-12-01",
+      "latest_update": "2026-12-01",
+      "context_window": "Not disclosed",
+      "parameters": "~4.5B effective",
+      "architecture": "Gemma 4 E4B",
+      "license": "Apache-2.0",
+      "modalities": "text/bio",
+      "release_type": "research release",
+      "source_urls": [
+        "https://deepmind.google/models/gemma/cellgemma/",
+        "https://huggingface.co/google/cellgemma-e4b"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Mistral Multimodal Embed 1B",
+      "developer": "Mistral AI",
+      "first_release": "2026-12-01",
+      "latest_update": "2026-12-01",
+      "context_window": "Not disclosed",
+      "parameters": "1.24B",
+      "architecture": "Embedding encoder",
+      "license": "Apache-2.0",
+      "modalities": "image,video,text->vector",
+      "release_type": "official release",
+      "source_urls": [
+        "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
+        "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Voxtral Transcribe 3 (Small/Mini)",
+      "developer": "Mistral AI",
+      "first_release": "2026-12-01",
+      "latest_update": "2026-12-01",
+      "context_window": "Not verified",
+      "parameters": "Not disclosed",
+      "architecture": "ASR",
+      "license": "Not disclosed",
+      "modalities": "audio->text",
+      "release_type": "official release",
+      "source_urls": [
+        "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Unlimited-SVG",
+      "developer": "Baidu",
+      "first_release": "2026-12-01",
+      "latest_update": "2026-12-01",
+      "context_window": "Not disclosed",
+      "parameters": "3.34B / 0.5B active",
+      "architecture": "MoE VLM",
+      "license": "MIT",
+      "modalities": "image->SVG",
+      "release_type": "official release",
+      "source_urls": [
+        "https://ai-tldr.dev/releases/baidu-unlimited-svg/",
+        "https://huggingface.co/baidu/Unlimited-SVG"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "MolmoWeb 2",
+      "developer": "Ai2",
+      "first_release": "2026-12-02",
+      "latest_update": "2026-12-02",
+      "context_window": "Not disclosed",
+      "parameters": "4B/9B/27B",
+      "architecture": "VLM web agent",
+      "license": "Apache-2.0",
+      "modalities": "image,text->action",
+      "release_type": "research release",
+      "source_urls": [
+        "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Molmo 3",
+      "developer": "Ai2",
+      "first_release": "2026-12-03",
+      "latest_update": "2026-12-03",
+      "context_window": "Not disclosed",
+      "parameters": "4B/8B",
+      "architecture": "VLM",
+      "license": "Apache-2.0 (4B, unconfirmed)",
+      "modalities": "image,text",
+      "release_type": "research release",
+      "source_urls": [
+        "https://ultrathink.ai/news/ai2-releases-molmo-3",
+        "https://huggingface.co/allenai/Molmo3-4B"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "DR-Tulu2-4B",
+      "developer": "Ai2",
+      "first_release": "2026-12-01",
+      "latest_update": "2026-12-01",
+      "context_window": "Not disclosed",
+      "parameters": "4B",
+      "architecture": "Dense, RL agent",
+      "license": "Open",
+      "modalities": "text",
+      "release_type": "research release",
+      "source_urls": [
+        "https://letsdatascience.com/news/ai2-releases-dr-tulu-2-open-4b-deep-research-agent-4b8632cd"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "MAI-Transcribe-2.5",
+      "developer": "Microsoft AI",
+      "first_release": "2026-12-03",
+      "latest_update": "2026-12-03",
+      "context_window": "1h audio <6s",
+      "parameters": "Not disclosed",
+      "architecture": "ASR",
+      "license": "Proprietary",
+      "modalities": "audio->text",
+      "release_type": "public preview",
+      "source_urls": [
+        "https://ai.azure.com/catalog/models/MAI-Transcribe-2.5"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "SOV-Omni-1-Mini",
+      "developer": "Salesforce",
+      "first_release": "2026-12-03",
+      "latest_update": "2026-12-03",
+      "context_window": "~32K",
+      "parameters": "31.4B",
+      "architecture": "Speech encoder + Gemma 4 31B",
+      "license": "Apache-2.0",
+      "modalities": "audio->text/tool calls",
+      "release_type": "official release",
+      "source_urls": [
+        "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "FLUX 3.1 Image",
+      "developer": "Black Forest Labs",
+      "first_release": "2026-12-03",
+      "latest_update": "2026-12-03",
+      "context_window": "N/A",
+      "parameters": "Not disclosed",
+      "architecture": "Image generation",
+      "license": "Proprietary / licensable",
+      "modalities": "text,image->image",
+      "release_type": "official release",
+      "source_urls": [
+        "https://bfl.ai/blog/flux-3-1"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "FLUNG 8B",
+      "developer": "Black Forest Labs",
+      "first_release": "2026-12-03",
+      "latest_update": "2026-12-03",
+      "context_window": "Not disclosed",
+      "parameters": "~7.9B",
+      "architecture": "Flow-matching non-autoregressive LM",
+      "license": "CC BY-NC 4.0 (secondary)",
+      "modalities": "text",
+      "release_type": "research release",
+      "source_urls": [
+        "https://explainx.ai/blog/black-forest-labs-flung-8b-language-flow-model-december-2026",
+        "https://huggingface.co/black-forest-labs/flung-8b"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Mistral Crash Dynamics",
+      "developer": "Mistral AI",
+      "first_release": "2026-12-03",
+      "latest_update": "2026-12-03",
+      "context_window": "N/A",
+      "parameters": "29M/358M/1.5B",
+      "architecture": "Physics foundation model",
+      "license": "Not disclosed",
+      "modalities": "simulation",
+      "release_type": "partner preview",
+      "source_urls": [
+        "https://mistral.ai/news/mistral-crash-dynamics/"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Fish Audio S3 Pro",
+      "developer": "Fish Audio",
+      "first_release": "2026-12-02",
+      "latest_update": "2026-12-02",
+      "context_window": "N/A",
+      "parameters": "Not disclosed",
+      "architecture": "TTS",
+      "license": "Proprietary",
+      "modalities": "text->audio",
+      "release_type": "official release",
+      "source_urls": [
+        "https://fish.audio/blog/fish-audio-s3-pro/"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Fish Transcribe Stream 2",
+      "developer": "Fish Audio",
+      "first_release": "2026-12-02",
+      "latest_update": "2026-12-02",
+      "context_window": "Streaming",
+      "parameters": "Not disclosed",
+      "architecture": "Streaming ASR",
+      "license": "Proprietary",
+      "modalities": "audio->text",
+      "release_type": "official release",
+      "source_urls": [
+        "https://fish.audio/blog/fish-audio-transcribe-2/"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Gnani Evon v3.5",
+      "developer": "Gnani.ai",
+      "first_release": "2026-12-03",
+      "latest_update": "2026-12-03",
+      "context_window": "Not disclosed",
+      "parameters": "31.6B",
+      "architecture": "Hybrid Mamba-Transformer MoE (Nemotron)",
+      "license": "Proprietary",
+      "modalities": "text",
+      "release_type": "official release",
+      "source_urls": [
+        "https://cxotoday.com/media-coverage/gnani-ai-launches-gnani-evon-3-5-an-indic-first-language-model-for-indias-voice-calling-and-agentic-workflows/"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "OpenThai2.1 ASR Streaming/Edge",
+      "developer": "iApp",
+      "first_release": "2026-12-02",
+      "latest_update": "2026-12-02",
+      "context_window": "N/A",
+      "parameters": "Edge 33M",
+      "architecture": "ASR",
+      "license": "OpenThai Community License 1.0",
+      "modalities": "audio->text",
+      "release_type": "official release",
+      "source_urls": [
+        "https://huggingface.co/iapp/OpenThai2.1-ASR-Streaming-20261202"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "GLM-5.4",
+      "developer": "Zhipu / Z.ai",
+      "first_release": "2026-11-23",
+      "latest_update": "2026-11-23",
+      "context_window": "1M",
+      "parameters": "~750B base",
+      "architecture": "Loop Transformer",
+      "license": "Proprietary (no weights)",
+      "modalities": "text,image",
+      "release_type": "API availability update",
+      "source_urls": [
+        "https://www.testingcatalog.com/z-ai-launches-glm-5-4-its-first-loop-transformer-model/"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "tracked-update",
+      "previous_specs": null
+    },
+    {
+      "model": "Step 5",
+      "developer": "StepFun",
+      "first_release": "2026-11-30",
+      "latest_update": "2026-11-30",
+      "context_window": "1M",
+      "parameters": "600B / 27B active",
+      "architecture": "MoE",
+      "license": "Proprietary",
+      "modalities": "text,image,video",
+      "release_type": "preview->GA",
+      "source_urls": [
+        "https://cryptobriefing.com/stepfun-launches-step-5-ai-model/"
+      ],
+      "weekly_report": "2026-12-07",
+      "status": "tracked-update",
+      "previous_specs": null
+    }
+  ],
+  "pricing_changes": [
+    {
+      "model": "Gemini 4 Carbon/Argon",
+      "date": "2026-12-01",
+      "previous": "$2/$10 per M",
+      "current": "$4/$20 per M",
+      "confidence": "aggregator"
+    }
+  ],
+  "deprecations": [
+    {
+      "model": "GPT-5, GPT-5 mini, GPT-5 nano, o3",
+      "retire_date": "2026-12-11",
+      "source": "Databricks release notes / aggregators"
+    }
+  ]
+}
