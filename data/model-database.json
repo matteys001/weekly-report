@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-14",
   "models": [
     {
       "model": "Amazon Ergo",
@@ -18,7 +18,7 @@
         "https://huggingface.co/Amazon-FMR/Ergo"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -37,7 +37,7 @@
         "https://huggingface.co/Qwen/Qwen4-35B-A3B"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -55,7 +55,7 @@
         "https://www.minimax.io/blog/m4"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -73,7 +73,7 @@
         "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -91,7 +91,7 @@
         "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -110,7 +110,7 @@
         "https://huggingface.co/google/medgemma-2-26B-A4B-it"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -128,7 +128,7 @@
         "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -147,7 +147,7 @@
         "https://huggingface.co/google/cellgemma-e4b"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -166,7 +166,7 @@
         "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -184,7 +184,7 @@
         "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -203,7 +203,7 @@
         "https://huggingface.co/baidu/Unlimited-SVG"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -221,7 +221,7 @@
         "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -240,7 +240,7 @@
         "https://huggingface.co/allenai/Molmo3-4B"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -258,7 +258,7 @@
         "https://letsdatascience.com/news/ai2-releases-dr-tulu-2-open-4b-deep-research-agent-4b8632cd"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -276,7 +276,7 @@
         "https://ai.azure.com/catalog/models/MAI-Transcribe-2.5"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -294,7 +294,7 @@
         "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -312,7 +312,7 @@
         "https://bfl.ai/blog/flux-3-1"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -331,7 +331,7 @@
         "https://huggingface.co/black-forest-labs/flung-8b"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -349,7 +349,7 @@
         "https://mistral.ai/news/mistral-crash-dynamics/"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -367,7 +367,7 @@
         "https://fish.audio/blog/fish-audio-s3-pro/"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -385,7 +385,7 @@
         "https://fish.audio/blog/fish-audio-transcribe-2/"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -403,7 +403,7 @@
         "https://cxotoday.com/media-coverage/gnani-ai-launches-gnani-evon-3-5-an-indic-first-language-model-for-indias-voice-calling-and-agentic-workflows/"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -421,7 +421,7 @@
         "https://huggingface.co/iapp/OpenThai2.1-ASR-Streaming-20261202"
       ],
       "weekly_report": "2026-12-07",
-      "status": "new",
+      "status": "tracked",
       "previous_specs": null
     },
     {
@@ -459,6 +459,440 @@
       "weekly_report": "2026-12-07",
       "status": "tracked-update",
       "previous_specs": null
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "developer": "OpenAI",
+      "first_release": "2026-12-11",
+      "latest_update": "2026-12-11",
+      "context_window": "~1.05M (922K in/128K out)",
+      "parameters": "Not disclosed",
+      "architecture": "Not disclosed",
+      "license": "Proprietary",
+      "modalities": "text,image,audio,video->text",
+      "release_type": "official release",
+      "source_urls": [
+        "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+        "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Muse Ember 1.1",
+      "developer": "Meta",
+      "first_release": "2026-12-08",
+      "latest_update": "2026-12-08",
+      "context_window": "1,048,576",
+      "parameters": "Not disclosed",
+      "architecture": "Not disclosed",
+      "license": "Proprietary",
+      "modalities": "text,image,video,pdf,audio->text",
+      "release_type": "official release",
+      "source_urls": [
+        "https://openrouter.ai/meta/muse-ember-1.1"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Nano Banana 3",
+      "developer": "Google",
+      "first_release": "2026-12-08",
+      "latest_update": "2026-12-08",
+      "context_window": "N/A",
+      "parameters": "Not disclosed",
+      "architecture": "Image gen/edit",
+      "license": "Proprietary",
+      "modalities": "text,image->image",
+      "release_type": "official release",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Gemini Transcribe 1",
+      "developer": "Google",
+      "first_release": "2026-12-10",
+      "latest_update": "2026-12-10",
+      "context_window": "8h audio",
+      "parameters": "Not disclosed",
+      "architecture": "ASR",
+      "license": "Proprietary",
+      "modalities": "audio->text",
+      "release_type": "official release",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Gemini Transcribe Live 1",
+      "developer": "Google",
+      "first_release": "2026-12-10",
+      "latest_update": "2026-12-10",
+      "context_window": "Streaming",
+      "parameters": "Not disclosed",
+      "architecture": "Streaming ASR",
+      "license": "Proprietary",
+      "modalities": "audio->text",
+      "release_type": "official release",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Qwen-Audio-3.1-Understanding",
+      "developer": "Alibaba Qwen",
+      "first_release": "2026-12-08",
+      "latest_update": "2026-12-08",
+      "context_window": "Not disclosed",
+      "parameters": "Not disclosed",
+      "architecture": "Audio-language model",
+      "license": "Proprietary (API)",
+      "modalities": "audio->text",
+      "release_type": "official release",
+      "source_urls": [
+        "https://www.startrise.io/models/alibaba/"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "qwen-audio-3.1-tts-flash",
+      "developer": "Alibaba Qwen",
+      "first_release": "2026-12-09",
+      "latest_update": "2026-12-09",
+      "context_window": "N/A",
+      "parameters": "Not disclosed",
+      "architecture": "TTS",
+      "license": "Proprietary (API)",
+      "modalities": "text->audio",
+      "release_type": "official release (single-source)",
+      "source_urls": [
+        "https://docs.qwencloud.com/changelog/models"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Cohere Transcribe 2 / 2 Nano",
+      "developer": "Cohere",
+      "first_release": "2026-12-07",
+      "latest_update": "2026-12-07",
+      "context_window": "N/A",
+      "parameters": "~2.15B / ~0.45B",
+      "architecture": "Conformer encoder-decoder ASR",
+      "license": "Apache-2.0 (secondary)",
+      "modalities": "audio->text",
+      "release_type": "official release",
+      "source_urls": [
+        "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "ZAYA1.5-8B-Diffusion",
+      "developer": "Zyphra",
+      "first_release": "2026-12-10",
+      "latest_update": "2026-12-10",
+      "context_window": "Not verified",
+      "parameters": "8.8B / 1.3B active (+0.67B draft heads)",
+      "architecture": "MoE + diffusion self-speculative decoding",
+      "license": "Apache-2.0",
+      "modalities": "text->text",
+      "release_type": "official release",
+      "source_urls": [
+        "https://marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release",
+        "https://recipes.vllm.ai/Zyphra/ZAYA1.5-8B-Diffusion"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Nanbeige4.3-3B",
+      "developer": "Nanbeige LLM Lab",
+      "first_release": "2026-12-08",
+      "latest_update": "2026-12-08",
+      "context_window": "512K",
+      "parameters": "3B non-embedding",
+      "architecture": "Looped Transformer",
+      "license": "Apache-2.0",
+      "modalities": "text->text",
+      "release_type": "official release",
+      "source_urls": [
+        "https://ai-tldr.dev/releases/nanbeige-4-3-3b/"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Magenta RealTime 3",
+      "developer": "Google Magenta",
+      "first_release": "2026-12-08",
+      "latest_update": "2026-12-08",
+      "context_window": "N/A",
+      "parameters": "2.3B",
+      "architecture": "Real-time music generation",
+      "license": "CC-BY-4.0 weights / Apache-2.0 code (secondary)",
+      "modalities": "audio->audio",
+      "release_type": "official release",
+      "source_urls": [
+        "https://alphasignal.ai/model/google-s-magenta-realtime-3-plays-live-music-with-you-in-40ms"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "HappyWan / HappyWan Prime",
+      "developer": "Alibaba",
+      "first_release": "2026-12-08",
+      "latest_update": "2026-12-08",
+      "context_window": "N/A",
+      "parameters": "Not disclosed",
+      "architecture": "Video gen",
+      "license": "Proprietary (API)",
+      "modalities": "text,image,video->video+audio",
+      "release_type": "official release",
+      "source_urls": [
+        "https://openrouter.ai/alibaba/happywan-20261207"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Midjourney V9",
+      "developer": "Midjourney",
+      "first_release": "2026-12-09",
+      "latest_update": "2026-12-09",
+      "context_window": "N/A",
+      "parameters": "Not disclosed",
+      "architecture": "Image gen",
+      "license": "Proprietary",
+      "modalities": "text->image",
+      "release_type": "official release",
+      "source_urls": [
+        "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "FLUX 3.1 Video",
+      "developer": "Black Forest Labs",
+      "first_release": "2026-12-09",
+      "latest_update": "2026-12-09",
+      "context_window": "N/A",
+      "parameters": "Not disclosed",
+      "architecture": "Video gen",
+      "license": "Proprietary API; enterprise self-host",
+      "modalities": "image,text->video+audio",
+      "release_type": "official release",
+      "source_urls": [
+        "https://cryptobriefing.com/black-forest-labs-flux-3-1-video-launch/"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Ideogram 4.6 Dev",
+      "developer": "Ideogram",
+      "first_release": "2026-12-09",
+      "latest_update": "2026-12-09",
+      "context_window": "N/A",
+      "parameters": "9.3B",
+      "architecture": "DiT",
+      "license": "Non-commercial weights (<$1M rev business OK)",
+      "modalities": "text,image->image",
+      "release_type": "official release",
+      "source_urls": [
+        "https://huggingface.co/ideogram-ai/ideogram-4.6-dev"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "MAI Code 2.1",
+      "developer": "Microsoft AI",
+      "first_release": "2026-12-10",
+      "latest_update": "2026-12-10",
+      "context_window": "Not verified",
+      "parameters": "Not disclosed",
+      "architecture": "Not disclosed",
+      "license": "Proprietary",
+      "modalities": "code",
+      "release_type": "announcement (single-source)",
+      "source_urls": [
+        "https://www.aichatdaily.com/ai-models/microsoft-mai-code-2-1-matches-gpt-6-2"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "AlphaFold Kinome",
+      "developer": "Google DeepMind / EMBL-EBI",
+      "first_release": "2026-12-10",
+      "latest_update": "2026-12-10",
+      "context_window": "N/A",
+      "parameters": "Not disclosed",
+      "architecture": "AlphaFold 3-based",
+      "license": "Data release",
+      "modalities": "protein",
+      "release_type": "research release",
+      "source_urls": [
+        "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Grafana O11y-1 Flash / Gavel-1 (Flash, Nano)",
+      "developer": "Grafana Labs",
+      "first_release": "2026-12-10",
+      "latest_update": "2026-12-10",
+      "context_window": "Not disclosed",
+      "parameters": "27B LoRA / 5B / 2B",
+      "architecture": "Fine-tunes (Qwen3.8-27B etc.)",
+      "license": "Apache-2.0 (Gavel-1 private preview)",
+      "modalities": "text->text",
+      "release_type": "official release",
+      "source_urls": [
+        "https://grafana.com/press/2026/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "QVAC TranscribePsy2 (0.6B/0.25B)",
+      "developer": "Tether AI Research",
+      "first_release": "2026-12-10",
+      "latest_update": "2026-12-10",
+      "context_window": "N/A",
+      "parameters": "627M / 254M",
+      "architecture": "ASR",
+      "license": "Apache-2.0",
+      "modalities": "audio->text",
+      "release_type": "official release",
+      "source_urls": [
+        "https://cryptobriefing.com/tether-qvac-transcribepsy2-offline-speech"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Gradium Phonon",
+      "developer": "Gradium",
+      "first_release": "2026-12-10",
+      "latest_update": "2026-12-10",
+      "context_window": "N/A",
+      "parameters": "~40M per model",
+      "architecture": "On-device TTS",
+      "license": "CC-BY-NC-4.0",
+      "modalities": "text->audio",
+      "release_type": "official release",
+      "source_urls": [
+        "https://gradium.ai/blog/phonon-15-languages-dec-2026"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Atlantic 27B / Atlantic Lite 4B 1.0",
+      "developer": "Krummholz AI",
+      "first_release": "2026-12-07",
+      "latest_update": "2026-12-07",
+      "context_window": "Not verified",
+      "parameters": "27B / 4B",
+      "architecture": "VLM",
+      "license": "Apache-2.0",
+      "modalities": "text,image->text",
+      "release_type": "official release (single-source)",
+      "source_urls": [
+        "https://www.nocode.mba/ai-release-tracker/releases/atlantic-27b-1-0"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Theta",
+      "developer": "Weight Space Labs",
+      "first_release": "2026-12-08",
+      "latest_update": "2026-12-08",
+      "context_window": "N/A",
+      "parameters": "200M/1B/3B",
+      "architecture": "Weight-space autoencoder",
+      "license": "MIT",
+      "modalities": "NN weights",
+      "release_type": "research release",
+      "source_urls": [
+        "https://letsdatascience.com/news/weight-space-labs-releases-theta-a-foundation-model-of-neura-56780d15"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Vernier-Det / Vernier-Prob",
+      "developer": "Ai2",
+      "first_release": "2026-12-07",
+      "latest_update": "2026-12-07",
+      "context_window": "N/A",
+      "parameters": "129M / 142M",
+      "architecture": "Weather downscaling",
+      "license": "Open (license not verified)",
+      "modalities": "gridded weather",
+      "release_type": "research release",
+      "source_urls": [
+        "https://letsdatascience.com/news/ai2-releases-vernier-to-downscale-noaa-forecasts-to-100-mete-d3e2b13e"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
+    },
+    {
+      "model": "Ai2 next Olmo (unnamed)",
+      "developer": "Ai2",
+      "first_release": "2026-12-10",
+      "latest_update": "2026-12-10",
+      "context_window": "Not verified",
+      "parameters": "72.6B / 4.1B active",
+      "architecture": "MoE",
+      "license": "Not stated (release early 2027)",
+      "modalities": "text",
+      "release_type": "preview",
+      "source_urls": [
+        "https://pasqualepillitteri.it/en/news/41575/ai2-announces-next-olmo-open-72b-moe"
+      ],
+      "weekly_report": "2026-12-14",
+      "status": "new",
+      "previous_specs": null
     }
   ],
   "pricing_changes": [
@@ -468,6 +902,24 @@
       "previous": "$2/$10 per M",
       "current": "$4/$20 per M",
       "confidence": "aggregator"
+    },
+    {
+      "date": "2026-12-11",
+      "item": "GPT-6.3 Astra",
+      "change": "$8/$40 per M (unchanged vs GPT-6.2 Astra)",
+      "report": "2026-12-14"
+    },
+    {
+      "date": "2026-12-08",
+      "item": "Silicon Data H100 index",
+      "change": "$3.19/GPU-hr (+60% YoY)",
+      "report": "2026-12-14"
+    },
+    {
+      "date": "2026-12-01",
+      "item": "CoreWeave HGX H100 node on-demand",
+      "change": "$49.24 -> $64.56/hr",
+      "report": "2026-12-14"
     }
   ],
   "deprecations": [
@@ -475,6 +927,18 @@
       "model": "GPT-5, GPT-5 mini, GPT-5 nano, o3",
       "retire_date": "2026-12-11",
       "source": "Databricks release notes / aggregators"
+    },
+    {
+      "date": "2026-12-11",
+      "item": "OpenAI API gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3, o3-pro",
+      "status": "scheduled shutdown (official page); execution not independently confirmed",
+      "report": "2026-12-14"
+    },
+    {
+      "date": "2026-12-23",
+      "item": "GPT-5.6 Sol in ChatGPT/Work/Codex",
+      "status": "scheduled",
+      "report": "2026-12-14"
     }
   ]
 }
